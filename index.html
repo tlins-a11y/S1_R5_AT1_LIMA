@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>casa serena. - Cadastro de cliente</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #F7F8F3;
+      color: #2B3324;
+    }
+    .cabecalho {
+      background-color: #FFFFFF;
+      border-bottom: 1px solid #EAECE6;
+      padding: 20px 32px;
+    }
+    .cabecalho-container {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .marca {
+      font-size: 24px;
+      color: #2B3324;
+      text-decoration: none;
+    }
+    .etiqueta-loja {
+      font-size: 14px;
+      color: #6B7263;
+    }
+    .conteudo {
+      max-width: 576px;
+      margin: 44px auto;
+      padding: 0 20px;
+    }
+    .cabecalho-pagina {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .cabecalho-pagina h1 {
+      font-size: 28px;
+      color: #2D3822;
+      margin-bottom: 8px;
+    }
+    .cabecalho-pagina p {
+      font-size: 15px;
+      color: #636B5C;
+    }
+    .formulario-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E5E8E0;
+      border-radius: 16px;
+      padding: 32px;
+    }
+    .card-topo {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .card-topo h2 {
+      font-size: 17px;
+      color: #23281E;
+    }
+    .card-topo span, .rodape-form {
+      font-size: 12.5px;
+      color: #6B7263;
+    }
+    .grade-dupla {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .grupo-campo {
+      margin-bottom: 18px;
+    }
+    .grupo-campo label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 7px;
+    }
+    .obrigatorio {
+      color: #465635;
+    }
+    .grupo-campo input {
+      width: 100%;
+      height: 44px;
+      padding: 0 14px;
+      border: 1px solid #D4D8CE;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+    }
+    .grupo-campo input:focus {
+      border-color: #465635;
+    }
+    .aceite-termos {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      margin: 6px 0 22px;
+    }
+    .link-privacidade {
+      display: inline-block;
+      font-size: 14px;
+      color: #3F4E2F;
+      margin-bottom: 24px;
+    }
+    .btn-cadastrar {
+      width: 100%;
+      height: 46px;
+      background-color: #465635;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .rodape-form {
+      text-align: center;
+      margin-top: 14px;
+    }
+    .btn-ajuda {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: #212121;
+      color: #FFFFFF;
+      border: none;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="cabecalho-container">
+      <a href="#" class="marca">casa serena.</a>
+      <span class="etiqueta-loja">Loja virtual</span>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <div class="cabecalho-pagina">
+      <h1>Cadastro de cliente</h1>
+      <p>Preencha seus dados para se cadastrar na loja.</p>
+    </div>
+
+    <form class="formulario-card">
+      <div class="card-topo">
+        <h2>Seus dados</h2>
+        <span>* Campos obrigatórios</span>
+      </div>
+
+      <div class="grupo-campo">
+        <label for="nome">Nome completo <span class="obrigatorio">*</span></label>
+        <input type="text" id="nome" placeholder="Digite seu nome completo" required>
+      </div>
+
+      <div class="grade-dupla">
+        <div class="grupo-campo">
+          <label for="email">E-mail <span class="obrigatorio">*</span></label>
+          <input type="email" id="email" placeholder="voce@exemplo.com" required>
+        </div>
+        <div class="grupo-campo">
+          <label for="celular">Celular <span class="obrigatorio">*</span></label>
+          <input type="tel" id="celular" placeholder="(11) 99999-9999" required>
+        </div>
+      </div>
+
+      <div class="grade-dupla">
+        <div class="grupo-campo">
+          <label for="senha">Senha <span class="obrigatorio">*</span></label>
+          <input type="password" id="senha" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+        </div>
+        <div class="grupo-campo">
+          <label for="confirmar-senha">Confirmar senha <span class="obrigatorio">*</span></label>
+          <input type="password" id="confirmar-senha" placeholder="Repita sua senha" minlength="8" required>
+        </div>
+      </div>
+
+      <label class="aceite-termos">
+        <input type="checkbox" required>
+        <span>Aceito a política de privacidade. <span class="obrigatorio">*</span></span>
+      </label>
+
+      <a href="#" class="link-privacidade">Ler política de privacidade</a>
+      <button type="submit" class="btn-cadastrar">Cadastrar</button>
+      <p class="rodape-form">Modelo demonstrativo · Não cria uma conta real.</p>
+    </form>
+  </main>
+</body>
+</html>
